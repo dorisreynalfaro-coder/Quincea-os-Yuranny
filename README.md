@@ -1,2 +1,2 @@
-# Quincea-os-Yuranny
+# Quinceaños-Yuranny
 Invitación Web de Quinceaños Yuranny
